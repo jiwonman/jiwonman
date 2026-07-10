@@ -1,33 +1,95 @@
 <div align="center">
- <h1>Ji won Lee</h1>
- <h3>⭐ SNS List ⭐</h3>
- <a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Tistory-248BFB?style=flat-square&logo=Thingiverse&logoColor=white"/> </a>
- <a href="https://www.instagram.com/ji._.onee/" target="_blank"><img src="https://img.shields.io/badge/instargram-E4405F?style=flat-square&logo=Instagram&logoColor=white"/></a>
- <a href="mailto:kusa1230@naver.com" target="_blank"><img src="https://img.shields.io/badge/Email-03C75A?style=flat-square&logo=Naver&logoColor=white"/></a>
 
- <h3>⭐ Commit State ⭐</h3>
- <img src="https://github-readme-stats.vercel.app/api?username=jiwonman&show_icons=true&theme=transparent" align="center" style="height:180px" />
- <img align="center" style="height:180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiwonman&layout=compact" />
- <hr>
- <h3>⭐ Study ⭐<h3>
- <table border="1">
-  <thead>
-   <tr>
-    <th>Studying</th>
-    <th>Tools</th>
-   </tr>
-  </thead>
-  <tbody>
-   <td>
-    <a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Nodejs-339933?style=flat-square&logo=Node.js&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=NVIDIA&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Nodejs-339933?style=flat-square&logo=Node.js&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Yolo-00FFFF?style=flat-square&logo=Yolo&logoColor=black"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=CSS3&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=flat-square&logo=Spring Boot&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/JavaScript-F7Df1E?style=flat-square&logo=JavaScript&logoColor=black"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=Java&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Raspberry Pi-A22846?style=flat-square&logo=Raspberry Pi&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Passport-34E27A?style=flat-square&logo=Passport&logoColor=white"/> </a>
-   </td>
-   <td>
-    <a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Visual Studio Code-007ACC?style=flat-square&logo=Visual Studio Code&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Intellij IDEA-000000?style=flat-square&logo=Intellij IDEA&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=Jupyter&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white"/> </a><a href="https://coddingjiwon.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=Postman&logoColor=white"/> </a>
-   </td>
-  </tbody>
- </table>
- <br>
- <hr>
-  <h3>⭐ Resume ⭐</h3>
-  <a href="https://www.notion.so/coddingjiwon/c5996885da8f4195973ae271c6782d5f" target="_blank"><img src="https://img.shields.io/badge/portfolio-181717?style=flat-square&logo=Notion&logoColor=white"/> </a>
+```ansi
+┌──────────────────────────────────────────────────────────────┐
+│  jiwonman@github                                             │
+│  ──────────────────────────────────────────────────────────  │
+│  $ whoami                                                    │
+│  꾸준히 배우고, 기록하고, 서비스로 연결하는 개발자 이지원   │
+│                                                              │
+│  $ focus                                                     │
+│  backend · web · ai · problem solving                        │
+└──────────────────────────────────────────────────────────────┘
+```
+
+</div>
+
+```bash
+$ cat profile.md
+name: Ji won Lee
+role: Developer in progress
+motto: "작게 만들고, 자주 기록하고, 끝까지 개선하기"
+```
+
+## ~/about
+
+```txt
+> 사용자에게 필요한 서비스를 만들기 위해 백엔드와 웹을 중심으로 공부합니다.
+> 배운 내용은 블로그에 남기고, 프로젝트는 가능한 한 직접 부딪히며 완성합니다.
+> 문제를 만나면 원인을 추적하고, 더 단순하고 읽기 쉬운 구조를 고민합니다.
+```
+
+## ~/workspace
+
+```bash
+$ tree interests
+interests
+├── backend
+│   ├── Java
+│   ├── Spring Boot
+│   └── MySQL
+├── frontend
+│   ├── JavaScript
+│   ├── React
+│   └── HTML / CSS
+├── ai-lab
+│   ├── Python
+│   ├── YOLO
+│   ├── NVIDIA
+│   └── Raspberry Pi
+└── tools
+    ├── IntelliJ IDEA
+    ├── VS Code
+    ├── Jupyter
+    ├── Git
+    ├── Postman
+    └── Notion
+```
+
+## ~/logs
+
+```bash
+$ tail -f growth.log
+[study]   새로 배운 개념은 짧게라도 기록합니다.
+[build]   작동하는 결과물을 먼저 만들고, 이후 구조를 다듬습니다.
+[debug]   에러 메시지를 출발점으로 원인을 끝까지 추적합니다.
+[team]    협업에서는 맥락 공유와 기록을 중요하게 생각합니다.
+```
+
+## ~/github
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=jiwonman&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Ji won Lee's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jiwonman&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+
+</div>
+
+## ~/connect
+
+```bash
+$ open links
+blog       https://coddingjiwon.tistory.com/
+portfolio  https://www.notion.so/coddingjiwon/c5996885da8f4195973ae271c6782d5f
+instagram  https://www.instagram.com/ji._.onee/
+email      mailto:kusa1230@naver.com
+```
+
+<div align="center">
+
+<a href="https://coddingjiwon.tistory.com/">Blog</a> ·
+<a href="https://www.notion.so/coddingjiwon/c5996885da8f4195973ae271c6782d5f">Portfolio</a> ·
+<a href="https://www.instagram.com/ji._.onee/">Instagram</a> ·
+<a href="mailto:kusa1230@naver.com">Email</a>
+
 </div>
